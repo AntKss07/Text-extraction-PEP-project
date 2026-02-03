@@ -1,0 +1,102 @@
+
+{
+    "title": "Health and Wellness Guide",
+    "description": "A canonical schema for a personal health and wellness guide.",
+    "type": "object",
+    "properties": {
+        "client_name": {
+            "type": "string",
+            "description": "The name of the client."
+        },
+        "date": {
+            "type": "string",
+            "description": "The date the guide was generated."
+        },
+        "primary_health_goals": {
+            "type": "array",
+            "description": "A list of the client's primary health goals.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "health_goal": {
+                        "type": "string",
+                        "description": "A specific health goal."
+                    },
+                    "importance": {
+                        "type": "string",
+                        "description": "The reason why this goal is important."
+                    }
+                }
+            }
+        },
+        "clinical_summary": {
+            "type": "string",
+            "description": "An overall integrated clinical summary of the client's health."
+        },
+        "functional_medicine_approach": {
+            "type": "string",
+            "description": "The functional medicine approach and assessment."
+        },
+        "physical_exam": {
+            "type": "string",
+            "description": "A summary of the physical examination findings."
+        },
+        "diagnostic_summary": {
+            "type": "string",
+            "description": "A summary of diagnostic imaging and electrocardiogram results."
+        },
+        "key_actions": {
+            "type": "array",
+            "description": "A list of key actions and recommendations.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "key_result_area": {
+                        "type": "string",
+                        "description": "The area of health the action pertains to (e.g., Inflammation, Gut Health)."
+                    },
+                    "action": {
+                        "type": "string",
+                        "description": "The specific recommended action."
+                    },
+                    "frequency": {
+                        "type": "string",
+                        "description": "How often the action should be performed."
+                    }
+                }
+            }
+        },
+        "progress_metrics": {
+            "type": "array",
+            "description": "Metrics to track progress over time.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "metric": {
+                        "type": "string",
+                        "description": "The metric being tracked (e.g., Waist Circumference, ALT)."
+                    },
+                    "current_value": {
+                        "type": "string",
+                        "description": "The current value of the metric."
+                    },
+                    "goal_3_month": {
+                        "type": "string",
+                        "description": "The 3-month goal for the metric."
+                    },
+                    "goal_6_month": {
+                        "type": "string",
+                        "description": "The 6-month goal for the metric."
+                    }
+                }
+            }
+        }
+    },
+    "required": [
+        "client_name",
+        "date",
+        "primary_health_goals",
+        "key_actions",
+        "progress_metrics"
+    ]
+}
